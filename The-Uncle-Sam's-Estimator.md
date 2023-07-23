@@ -39,7 +39,7 @@ The Uncle Sam’s Estimator is used for estimating the taxes owed to Uncle Sam (
 - Verify that the pre-tax contributions are added based on the IRS limits
 - Calculate AGI using the base annual income and pre-tax contributions
 - Calculate taxable income based on the standard deduction obtained using the filing status of the user
-- Calculate estimated federal income tax
-- Calculate estimated state income tax
-- Calculate estimated FICA tax
-- Calculate estimated total tax
+- Estimate federal income tax
+- Estimate state income tax
+- Estimate FICA tax
+- Estimate total tax
